@@ -5,3 +5,4 @@
 |[[Tips]JS_HTML用Sample.html](https://github.com/Hiroyuki-Moriya/JavaScript_knowledge/blob/main/[Tips]JS_HTML用Sample.html)|HTML記述用のHTMLソースサンプル|
 |[[Tips]JS_HTML用Sample.js](https://github.com/Hiroyuki-Moriya/JavaScript_knowledge/blob/main/[Tips]JS_HTML用Sample.js)|HTML記述用のJavaScriptソースサンプル|
 |[[Tips]JS_基本事項.md](https://github.com/Hiroyuki-Moriya/JavaScript_knowledge/blob/main/[Tips]JS_基本事項.md)|JavaScriptの基本事項|
+|[URLencDecord.html](https://github.com/Hiroyuki-Moriya/JavaScript_knowledge/blob/main/[Tips]JS_基本事項.md)|URLエンコード・デコード(％混じりのURLと日本語交じりのURLの相互変換)|
